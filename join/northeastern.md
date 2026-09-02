@@ -23,59 +23,48 @@ p {
 }
 </style>
 
+If you are interested in contributing to research in the NeuMove Lab, we encourage you to reach out **early in your time at Northeastern**. Research training and meaningful project contributions take time, and we generally prefer students who expect to remain at Northeastern for **at least another 1.5 years** (the longer, the better).
 
-After reviewing the following information, if you are interested, send your **resume** and a brief **statement of interest** to Dr. Song at `s.song[at]northeastern.edu` with the subject line "NeuMove Application".
+Students typically begin through one of the two opportunities below. These are designed both to help you explore NeuMove Lab's research and develop relevant skills, and to help us identify students who may be a good fit for future research involvement.
+
+After reviewing the opportunities below, send your **resume** and a brief **statement of interest** to Dr. Song at `s.song[at]northeastern.edu`. Please indicate which opportunity interests you.
+
+Use a subject line that includes your program and expected graduation year, for example:
+
+* `NeuMove Application: Undergraduate, Class of 2029`
+* `NeuMove Application: MS, Expected 2028`
 
 <!--Taking my class, **ME 5663: Neuromechanical simulation of human movement**, in Fall 2026 will be your best opportunity to explore our research area and prepare for potential research involvement. -->
 
-Undergraduate and master’s students at Northeastern typically begin with either a **research internship** or one of our **self-paced study** options, which serve as an initial phase before joining the lab. Students who demonstrate sufficient progress and commitment during this phase may be invited to contribute more directly to ongoing research.
-
-If you are interested in getting started through either the internship or self-paced study option, let me know, and I will provide more information.
-
-
-&nbsp;
+ 
 
 ---
-&nbsp;
 
-### **Research Internships**
-&nbsp;
+ 
 
-**Exoskeleton Assistant:** Help conduct ankle exoskeleton experiments
-- Commitment:
-  - Minimum of 4 hours/week
-- Experience you will gain:
-  - Conducting human subject experiments
-  - Operating ankle exoskeletons
-  - Gaining hands-on experience with gait lab systems (motion capture and metabolic measurement systems)
+### **Neuromechanical Simulation Track**
 
-&nbsp;
+ 
+
+**For students interested in computational modeling, simulation, control, and machine learning.**
+
+Students complete a self-paced tutorial curated by NeuMove Lab to introduce the computational tools and methods we use for neuromusculoskeletal simulation and control of human movement.
+
+Students who make strong progress may have opportunities to work with NeuMove graduate students on ongoing research projects.
+
+ 
 
 ---
-&nbsp;
 
-### **NeuMove Study Groups**
-&nbsp;
+ 
 
-We provide three self-paced study options for students interested in learning more about our research. After reaching out to me, you may explore these materials at your own pace with no obligation to complete them.
+### **Motion Analysis Program**
 
-- **MyoAssist:** Complete the [MyoAssist online tutorial](https://myoassist.neumove.org)
-- **DRL Basics:** Learn the fundamentals of deep reinforcement learning (DRL) and its application in MyoSuite. You will practice applying DRL to generate diverse human movements in Python/MyoSuite.
-  - [MyoSuite](https://sites.google.com/view/myosuite)
-- **Reflex Locomotion Model:** Reimplement our reflex-based neuromechanical simulations in Matlab/Simulink or Python/MyoSuite.
-  - [Paper presenting the reflex-based model](https://physoc.onlinelibrary.wiley.com/doi/full/10.1113/JP270228)
-  - [Video of the reflex-based model](https://youtu.be/ZkOrRcc4dWg?si=zbsGoS9ghmDwdkXB)
+ 
 
-&nbsp;
+**For students interested in experimental biomechanics, motion capture, and human movement analysis.**
 
-**Process:**
-- Contact Dr. Song and indicate which self-paced study track you’re interested in.
-- Study the provided material and send weekly progress reports (typically completed within one semester).
-- Upon completion, give a presentation to Dr. Song on the studied materials.
-- After successfully completing the study phase (including the presentation), if you have more than 6 months before graduation, you will be invited to officially join the lab, where you could collaborate on ongoing projects or pursue your own research ideas under Dr. Song’s supervision.
+Students complete structured technical training followed by hands-on laboratory sessions covering our motion capture and biomechanical analysis workflow.
 
-&nbsp;
+Students who successfully complete the program will receive a **NeuMove Motion Analysis Program Certificate** describing the training they completed and may have opportunities to contribute to ongoing research projects.
 
-**Expected Commitment:**
-- Study phase: 5+ hours/week (no obligation on either side to start, complete, or continue)
-- Research phase: 10+ hours/week
