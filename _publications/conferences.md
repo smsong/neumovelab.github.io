@@ -15,6 +15,21 @@ hide: false
 
 <div class="publication">
   <div class="image">
+    <img src="/assets/publications/c_2026_MyoChallenge2024.png" alt="Image Description">
+  </div>
+  <div class="info">
+    <div><strong>MyoChallenge 2024: A New Benchmark for Physiological Dexterity and Agility in Bionic Humans</strong></div>
+    <div><em>H Wang*, CK Tan*, B Hodossy*, S Lyu*, P Schumacher*, et al.</em></div>
+    <div><i>NeurIPS</i>, 2026</div>
+    <div class="links">
+      <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/5a8f69523f9511a5706568c552de0ebb-Abstract-Datasets_and_Benchmarks_Track.html" target="_blank">paper</a>
+      <a href="https://sites.google.com/view/myosuite/myochallenge/myochallenge-2024" target="_blank">MyoChallenge 2024</a>
+    </div>
+  </div>
+</div>
+
+<div class="publication">
+  <div class="image">
     <img src="/assets/publications/c_2026_Exo-Plore.png" alt="Image Description">
   </div>
   <div class="info">
@@ -109,7 +124,7 @@ hide: false
   </div>
   <div class="info">
     <div><strong>Myochallenge 2023: Towards human-level dexterity and agility</strong></div>
-    <div><em>VV Caggiano* G Durandau* C Wang* CK Tan*, P Schumacher*, et al.</em></div>
+    <div><em>V Caggiano* G Durandau* C Wang* CK Tan*, P Schumacher*, et al.</em></div>
     <div><i>OpenReview.net</i>, 2024</div>
     <div class="links">
       <a href="https://openreview.net/forum?id=3A84lx1JFh#discussion" target="_blank">paper</a>
@@ -153,7 +168,7 @@ hide: false
   </div>
   <div class="info">
     <div><strong>MyoChallenge 2022: Learning contact-rich manipulation using a musculoskeletal hand</strong></div>
-    <div><em>V Caggiano, G Durandau, H Wang, ..., S Song, M Sartori, & V Kumar</em></div>
+    <div><em>V Caggiano, et al.</em></div>
     <div><i>PMLR</i>, 2023</div>
     <div class="links">
       <a href="https://proceedings.mlr.press/v220/caggiano23a" target="_blank">paper</a>

@@ -15,6 +15,21 @@ hide: false
 
 <div class="publication">
   <div class="image">
+    <img src="/assets/publications/j_2026_MyoAssist.png" alt="Image Description">
+  </div>
+  <div class="info">
+    <div><strong>MyoAssist 1.0: An Open-Source Framework for Neuromechanical Simulation of Physical Human-Device Interaction</strong></div>
+    <div><em>C Robbins*, H Son*, …, & S Song</em></div>
+    <div><i>submitted</i></div>
+    <div class="links">
+      <a href="https://www.biorxiv.org/content/10.64898/2026.08.25.746839v1" target="_blank">bioRxiv</a>
+      <a href="https://myoassist.neumove.org/" target="_blank">MyoAssist</a>
+    </div>
+  </div>
+</div>
+
+<div class="publication">
+  <div class="image">
     <img src="/assets/publications/j_2026_dAngelis.png" alt="Image Description">
   </div>
   <div class="info">
