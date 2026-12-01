@@ -24,8 +24,6 @@ hide: false
     <div class="links">
       <a href="https://arxiv.org/abs/2611.41579" target="_blank">arXiv</a>
       <a href="https://diffneusim.neumove.org/" target="_blank">DiffNeuSim</a>
-      <a href="https://www.youtube.com/watch?v=aaMw1Ycz4FE" target="_blank">video</a>
-      <a href="https://github.com/neumovelab/diffneusim" target="_blank">code</a>
     </div>
   </div>
 </div>
