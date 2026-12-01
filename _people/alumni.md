@@ -39,6 +39,11 @@ auto-header: none
 	<div class="spec">
 		<p>
 		<strong>Fabio Izzi</strong><br>
+		<span style="font-size: 80%; line-height: 1.1; display: inline-block;">
+			Next position:<br>
+			Senior Control and Software Engineer<br>
+			NEURA
+		</span><br>
 		<a href="https://scholar.google.com/citations?user=xvlJPPoAAAAJ&hl=en" target="_blank" title="google scholar"><i class="ai ai-google-scholar"></i></a>&nbsp;
 		<a href="https://www.linkedin.com/in/fabio-izzi/?originalSubdomain=de" target="_blank" title="linkedin"><i class="fa-brands fa-linkedin"></i></a>&nbsp;
 		<a href="https://twitter.com/fi_izzi" target="_blank"><i class="fa-brands fa-x-twitter" title="twitter"></i></a><font style="font-size: 250%"><br></font>
