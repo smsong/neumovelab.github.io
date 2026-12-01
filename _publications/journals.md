@@ -15,6 +15,23 @@ hide: false
 
 <div class="publication">
   <div class="image">
+    <img src="/assets/publications/j_2026_diffneusim.png" alt="Image Description">
+  </div>
+  <div class="info">
+    <div><strong>DiffNeuSim: A Differentiable Neuromechanical Simulator for Full-Body Musculoskeletal Motion</strong></div>
+    <div><em>H Son & S Song</em></div>
+    <div><i>submitted</i></div>
+    <div class="links">
+      <a href="https://arxiv.org/abs/2611.41579" target="_blank">arXiv</a>
+      <a href="https://diffneusim.neumove.org/" target="_blank">DiffNeuSim</a>
+      <a href="https://www.youtube.com/watch?v=aaMw1Ycz4FE" target="_blank">video</a>
+      <a href="https://github.com/neumovelab/diffneusim" target="_blank">code</a>
+    </div>
+  </div>
+</div>
+
+<div class="publication">
+  <div class="image">
     <img src="/assets/publications/j_2026_MyoAssist.png" alt="Image Description">
   </div>
   <div class="info">
