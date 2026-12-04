@@ -15,6 +15,20 @@ hide: false
 
 <div class="publication">
   <div class="image">
+    <img src="/assets/publications/c_2027_Exo-MuscleMimic.png" alt="Image Description">
+  </div>
+  <div class="info">
+    <div><strong>MuscleMimic-Exo: Full-Body Musculoskeletal Simulation of Exoskeleton-Assisted Dynamic Walking</strong></div>
+    <div><em>H Wang, R Rastogi, J Kövecses, S Song, & G Durandau</em></div>
+    <div><i>submitted</i></div>
+    <div class="links">
+      <a href="https://www.biorxiv.org/content/10.64898/2026.11.30.770390v1" target="_blank">bioRxiv</a>
+    </div>
+  </div>
+</div>
+
+<div class="publication">
+  <div class="image">
     <img src="/assets/publications/c_2026_MyoChallenge2024.png" alt="Image Description">
   </div>
   <div class="info">
